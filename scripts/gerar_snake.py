@@ -12,7 +12,8 @@ cell, gap, topo = 11, 3, 26
 w = semanas * (cell + gap) + 10
 h = topo + 7 * (cell + gap) + 8
 partes = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}">']
-partes.append(f'<text x="5" y="17" font-family="sans-serif" font-size="13" fill="#e6edf3">{total} contribuições no último ano</text>')
+partes.append('<style>.c{fill:#8c1230;font-weight:bold}@media (prefers-color-scheme: dark){.c{fill:#e6edf3}}</style>') 
+partes.append(f'<text class="c" x="5" y="17" font-family="sans-serif" font-size="13">{total} contribuições no último ano</text>')
 for i, n in enumerate(niveis):
     x = 5 + (i // 7) * (cell + gap)
     y = topo + (i % 7) * (cell + gap)
