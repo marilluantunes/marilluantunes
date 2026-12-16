@@ -27,11 +27,9 @@ caminho = "M " + " L ".join(f"{x:.0f} {y:.0f}" for x, y in pontos)
 partes.append(f'<path id="rota" d="{caminho}" fill="none"/>')
 borboleta = (
     '<g><g transform="scale(0.6)">'
-    '<g><path d="M-1 -3 L-8 -12 L-15 -11 L-12 -4 L-5 0 Z" fill="#1e5adc"/><path d="M-1 1 L-10 1 L-13 5 L-10 9 L-13 14 L-6 7 Z" fill="#96cdff"/><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></g>'
-    '<g><path d="M1 -3 L8 -12 L15 -11 L12 -4 L5 0 Z" fill="#1e5adc"/><path d="M1 1 L10 1 L13 5 L10 9 L13 14 L6 7 Z" fill="#96cdff"/><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></g>'
-    '<ellipse cx="0" cy="0" rx="1.3" ry="6" fill="#141428"/>'
-    '<path d="M0 -6 Q -3 -10 -6 -11" stroke="#141428" fill="none" stroke-width="0.8"/>'
-    '<path d="M0 -6 Q 3 -10 6 -11" stroke="#141428" fill="none" stroke-width="0.8"/>'
+    '<g><path d="M-1 -3 L-8 -12 L-15 -11 L-12 -4 L-5 0 Z" fill="#1e5adc"/><path d="M-1 -2.5 L-7.5 -10 L-13 -9.5 L-10.5 -4 L-5 -0.5 Z" fill="#96cdff"/><path d="M-9.5 -8.5 a2.2 2.2 0 1 1 2.2 2.2 a1.1 1.1 0 1 0 -1.1 -1.1" fill="none" stroke="#ffffff" stroke-width="0.7"/><path d="M-1 1 L-10 1 L-13 5 L-10 9 L-13 14 L-6 7 Z" fill="#96cdff"/><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></g>'
+    '<g><path d="M1 -3 L8 -12 L15 -11 L12 -4 L5 0 Z" fill="#1e5adc"/><path d="M1 -2.5 L7.5 -10 L13 -9.5 L10.5 -4 L5 -0.5 Z" fill="#96cdff"/><path d="M9.5 -8.5 a2.2 2.2 0 1 0 -2.2 2.2 a1.1 1.1 0 1 1 1.1 -1.1" fill="none" stroke="#ffffff" stroke-width="0.7"/><path d="M1 1 L10 1 L13 5 L10 9 L13 14 L6 7 Z" fill="#96cdff"/><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></g>'
+    '<ellipse cx="0" cy="0" rx="1.3" ry="6" fill="#141428"/><path d="M0 -6 Q -3 -10 -6 -11" stroke="#141428" fill="none" stroke-width="0.8"/><path d="M0 -6 Q 3 -10 6 -11" stroke="#141428" fill="none" stroke-width="0.8"/>'
     '</g>'
     '<animateMotion dur="30s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion>'
     '</g>'
