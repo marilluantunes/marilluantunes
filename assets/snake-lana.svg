@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="752" height="132" viewBox="0 0 752 132">
-<text x="5" y="17" font-family="sans-serif" font-size="13" fill="#e6edf3">384 contribuições no último ano</text>
+<text x="5" y="17" font-family="sans-serif" font-size="13" fill="#e6edf3">386 contribuições no último ano</text>
 <rect x="5" y="26" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="5" y="40" width="11" height="11" rx="2" fill="#161b22"/>
 <rect x="5" y="54" width="11" height="11" rx="2" fill="#161b22"/>
@@ -374,9 +374,5 @@
 <rect x="747" y="26" width="11" height="11" rx="2" fill="#c2183f"/>
 <rect x="747" y="40" width="11" height="11" rx="2" fill="#ff5c8a"/>
 <path id="rota" d="M 10 46 L 94 102 L 178 46 L 262 102 L 346 46 L 430 102 L 514 46 L 598 102 L 682 46 L 742 68" fill="none"/>
-<circle r="4" fill="#ffd3e0"><animateMotion dur="60s" begin="0.0s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion></circle>
-<circle r="3" fill="#ffb3c6"><animateMotion dur="60s" begin="-0.3s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion></circle>
-<circle r="3" fill="#ff8fab"><animateMotion dur="60s" begin="-0.6s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion></circle>
-<circle r="2" fill="#ff7d9c"><animateMotion dur="60s" begin="-0.8999999999999999s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion></circle>
-<circle r="2" fill="#ff5c8a"><animateMotion dur="60s" begin="-1.2s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion></circle>
+<g><ellipse cx="-7" cy="-3" rx="7" ry="5" fill="#286ee6"><animateTransform attributeName="transform" type="scale" values="1 1;0.35 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse><ellipse cx="7" cy="-3" rx="7" ry="5" fill="#286ee6"><animateTransform attributeName="transform" type="scale" values="1 1;0.35 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse><ellipse cx="-5" cy="4" rx="5" ry="3.5" fill="#5aa0ff"><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse><ellipse cx="5" cy="4" rx="5" ry="3.5" fill="#5aa0ff"><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse><ellipse cx="0" cy="0" rx="2" ry="6" fill="#0a1432"/><path d="M0 -6 Q -4 -11 -7 -12" stroke="#0a1432" fill="none" stroke-width="1.2"/><path d="M0 -6 Q 4 -11 7 -12" stroke="#0a1432" fill="none" stroke-width="1.2"/><animateMotion dur="50s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion></g>
 </svg>
