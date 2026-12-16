@@ -1,4 +1,4 @@
-<h1 align="center">Maria Luiza Antunes</h1>
+<p align="center"><img src="https://raw.githubusercontent.com/marilluantunes/marilluantunes/main/assets/nome.svg" alt="Maria Luiza Antunes" width="575"></p>
 
 <p align="center">Brasília/DF</p>
 
