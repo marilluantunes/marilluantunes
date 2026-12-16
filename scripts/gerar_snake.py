@@ -1,4 +1,4 @@
-# grafico de contribuicoes vermelho sobre fundo escuro, com a contagem do ano e a cobrinha fininha passeando sem comer os quadradinhos
+# grafico de contribuicoes vermelho sobre fundo escuro, com a contagem do ano e uma borboleta azul morpho passeando entre os quadradinhos
 import re, urllib.request
 
 url = "https://github.com/users/marilluantunes/contributions"
@@ -24,11 +24,19 @@ for s in range(0, semanas, 6):
 pontos.append((w - 10, topo + 3 * (cell + gap)))
 caminho = "M " + " L ".join(f"{x:.0f} {y:.0f}" for x, y in pontos)
 partes.append(f'<path id="rota" d="{caminho}" fill="none"/>')
-for k, (r, cor) in enumerate([(4, "#ffd3e0"), (3, "#ffb3c6"), (3, "#ff8fab"), (2, "#ff7d9c"), (2, "#ff5c8a")]):
-    partes.append(
-        f'<circle r="{r}" fill="{cor}"><animateMotion dur="60s" begin="{-k * 0.3}s" repeatCount="indefinite">'
-        f'<mpath href="#rota"/></animateMotion></circle>'
-    )
+borboleta = (
+    '<g>'
+    '<ellipse cx="-7" cy="-3" rx="7" ry="5" fill="#286ee6"><animateTransform attributeName="transform" type="scale" values="1 1;0.35 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse>'
+    '<ellipse cx="7" cy="-3" rx="7" ry="5" fill="#286ee6"><animateTransform attributeName="transform" type="scale" values="1 1;0.35 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse>'
+    '<ellipse cx="-5" cy="4" rx="5" ry="3.5" fill="#5aa0ff"><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse>'
+    '<ellipse cx="5" cy="4" rx="5" ry="3.5" fill="#5aa0ff"><animateTransform attributeName="transform" type="scale" values="1 1;0.4 1;1 1" dur="0.7s" repeatCount="indefinite"/></ellipse>'
+    '<ellipse cx="0" cy="0" rx="2" ry="6" fill="#0a1432"/>'
+    '<path d="M0 -6 Q -4 -11 -7 -12" stroke="#0a1432" fill="none" stroke-width="1.2"/>'
+    '<path d="M0 -6 Q 4 -11 7 -12" stroke="#0a1432" fill="none" stroke-width="1.2"/>'
+    '<animateMotion dur="50s" repeatCount="indefinite"><mpath href="#rota"/></animateMotion>'
+    '</g>'
+)
+partes.append(borboleta)
 partes.append("</svg>")
 open("assets/snake-lana.svg", "w").write("\n".join(partes))
 print("ok", semanas, "semanas, total", total)
