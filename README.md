@@ -4,7 +4,7 @@
 
 <p align="center">
   <i>"I believe in the person I want to become"</i><br>
- <br>— Lana Del Rey
+  — Lana Del Rey
 </p>
 
 <p align="center">
