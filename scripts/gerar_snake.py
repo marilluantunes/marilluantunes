@@ -7,7 +7,7 @@ niveis = [int(n) for n in re.findall(r'data-level="(\d)"', html)]
 m = re.search(r'([\d.,]+)\s+contributions?\s+in the last year', html)
 total = m.group(1) if m else "?"
 semanas = len(niveis) // 7
-cores = ["#161b22", "#5c0e1e", "#8c1230", "#c2183f", "#ff5c8a"]
+cores = ["#a8b3bd", "#5c0e1e", "#8c1230", "#c2183f", "#ff5c8a"]
 cell, gap, topo = 11, 3, 26
 w = semanas * (cell + gap) + 10
 h = topo + 7 * (cell + gap) + 8
