@@ -16,7 +16,7 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/marilluantunes/marilluantunes/main/assets/snake-lana.svg" alt="Gráfico de contribuições animado">
+  <img src="https://grafico-ao-vivo.vercel.app/api/graph" alt="Gráfico de contribuições animado">
 </p>
 
 ## Projetos principais
